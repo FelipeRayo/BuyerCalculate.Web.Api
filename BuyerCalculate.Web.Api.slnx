@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="BuyerCalculate.Api.Application/BuyerCalculate.Api.Application.csproj" Id="1180d60a-ab66-4223-8d70-805b2a57bfb7" />
+    <Project Path="BuyerCalculate.Api.Domain/BuyerCalculate.Api.Domain.csproj" Id="a5a079ad-990a-4a36-afa2-0f871bded678" />
+    <Project Path="BuyerCalculate.Api.Infraestructure/BuyerCalculate.Api.Infraestructure.csproj" Id="26455eec-7b2b-4e34-8662-9d5f60b074f0" />
+    <Project Path="BuyerCalculate.Web.Api/BuyerCalculate.Api.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="BuyerCalculate.Api.Web.Tests/BuyerCalculate.Api.Web.Tests.csproj" Id="9d3a8b8c-b107-4856-880b-91f56f19ef7f" />
+  </Folder>
+</Solution>
